@@ -47,10 +47,10 @@ lib/
 ## Screenshot Aplikasi
 
 ### Halaman Login
-![Login](screenshots/login.png)
+![Login](screenshots/login.png.jpeg)
 
 ### Halaman Chat
-![Chat](screenshots/chat.png)
+![Chat](screenshots/chat.png.jpeg)
 
 ### Halaman Ruang Chat
-![Room](screenshots/room.png)
+![Room](screenshots/room.png.jpeg)
