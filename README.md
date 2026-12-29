@@ -1,17 +1,49 @@
-# flutterfirebase
+# Satuara — Flutter + Firebase + REST API
 
-A new Flutter project.
+- **Nama:** (isi nama)
+- **NIM:** (isi NIM)
 
-## Getting Started
+Aplikasi chat Flutter dengan login Firebase dan backend REST API (`notification_api`, Flask + MySQL).
 
-This project is a starting point for a Flutter application.
+## Fitur
 
-A few resources to get you started if this is your first Flutter project:
+- Daftar akun dan login (Firebase Authentication)
+- Chat antar pengguna dengan status centang dan kirim foto
+- Notifikasi pesan baru (FCM)
+- Kotak masuk notifikasi
+- Ubah profil (nama, NIM, prodi)
+- Rekam rute lari dan riwayatnya
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Struktur `lib/`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```text
+lib/
+├── models/                    # Model data chat
+├── screens/                   # Halaman aplikasi
+├── utils/                     # Format waktu
+├── widgets/                   # Komponen tampilan
+├── api_service.dart           # Request ke backend
+├── firebase_options.dart      # Konfigurasi Firebase
+├── main.dart                  # Titik awal dan halaman login
+├── notification_service.dart  # Notifikasi
+└── theme.dart                 # Warna dan gaya
+```
+
+## Cara Menjalankan
+
+1. Nyalakan MySQL dan server `notification_api` (`python app.py`).
+2. Jalankan aplikasi:
+   ```bash
+   flutter pub get
+   flutter run -d chrome
+   ```
+3. Buat APK:
+   ```bash
+   flutter build apk --release
+   ```
+
+## Screenshot
+
+| Login | Daftar chat | Ruang chat |
+|---|---|---|
+| ![Login](screenshots/login.png) | ![Chat](screenshots/chat.png) | ![Ruang chat](screenshots/room.png) |
