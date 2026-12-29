@@ -46,4 +46,4 @@ lib/
 
 | Login | Daftar chat | Ruang chat |
 |---|---|---|
-| ![Login](screenshots/login.png) | ![Chat](screenshots/chat.png) | ![Ruang chat](screenshots/room.png) |
+| ![Login](screenshots/login.jpeg) | ![Chat](screenshots/chat.jpeg) | ![Ruang chat](screenshots/room.jpeg) |
