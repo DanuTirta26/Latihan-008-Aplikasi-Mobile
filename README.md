@@ -44,13 +44,6 @@ lib/
 
 ## Screenshot
 
-## Screenshot Aplikasi
-
-### Halaman Login
-![Login](screenshots/login.png.jpeg)
-
-### Halaman Chat
-![Chat](screenshots/chat.png.jpeg)
-
-### Halaman Ruang Chat
-![Room](screenshots/room.png.jpeg)
+| Login | Daftar chat | Ruang chat |
+|---|---|---|
+| ![Login](screenshots/login.png) | ![Chat](screenshots/chat.png) | ![Ruang chat](screenshots/room.png) |
